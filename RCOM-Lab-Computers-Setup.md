@@ -1,5 +1,3 @@
-# RCOM Lab Computers Setup
-
 This is a setup example for **Bench 4** in the Lab Room.
 
 ---
