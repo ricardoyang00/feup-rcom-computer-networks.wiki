@@ -1,0 +1,1 @@
+This setup guide was created by Ricardo Yang and Bruno Huang during the 2024/25 academic year under the guidance of Professor Eduardo Almeida.
