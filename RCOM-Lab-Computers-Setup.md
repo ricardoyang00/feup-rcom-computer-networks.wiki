@@ -1,3 +1,6 @@
+> [!NOTE]  
+> These instructions are primarily for demonstration purposes.
+
 This is a setup example for **Bench 4** in the Lab Room.
 
 ---
