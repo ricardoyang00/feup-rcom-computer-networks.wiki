@@ -1,5 +1,5 @@
 > [!NOTE]  
-> These instructions are primarily for demonstration purposes.
+> These instructions are dedicated to the demonstration class
 
 This is a setup example for **Bench 4** in the Lab Room.
 
